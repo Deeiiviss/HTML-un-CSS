@@ -11,3 +11,4 @@ IT mācību centra mājaslapa.
 - Flexbox
 - Grid
 - Responsive Design
+Parbaudits un sagatavots iesnieg�anai.
