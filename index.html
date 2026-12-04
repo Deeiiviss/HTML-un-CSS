@@ -51,4 +51,76 @@
     <p>IT mācību centrs</p>
   </footer>
 </body>
-</html>
+<h3>Kursu grafiks</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Kurss</th>
+            <th>Dienas</th>
+            <th>Laiks</th>
+            <th>Cena</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML pamati</td>
+            <td>Pirmdiena, Trešdiena</td>
+            <td>16:00 - 18:00</td>
+            <td>30 EUR</td>
+          </tr>
+          <tr>
+            <td>CSS un dizains</td>
+            <td>Otrdiena, Ceturtdiena</td>
+            <td>16:00 - 18:00</td>
+            <td>30 EUR</td>
+          </tr>
+          <tr>
+            <td>Git un GitHub</td>
+            <td>Piektdiena</td>
+            <td>17:30 - 19:30</td>
+            <td>50 EUR</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Pieteikšanās forma</h3>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Vārds:</label>
+          <input type="text" id="name" name="name" placeholder="Ievadiet savu vārdu" required>
+        </div>
+        <div>
+          <label for="email">E-pasts:</label>
+          <input type="email" id="email" name="email" placeholder="piemers@epasts.lv" required>
+        </div>
+        <div>
+          <label for="phone">Tālrunis:</label>
+          <input type="tel" id="phone" name="phone" placeholder="+371 20000000" required>
+        </div>
+        <div>
+          <label for="course">Kurss:</label>
+          <select id="course" name="course" required>
+            <option value="">-- Izvēlieties kursu --</option>
+            <option value="html">HTML pamati</option>
+            <option value="css">CSS un dizains</option>
+            <option value="git">Git un GitHub</option>
+          </select>
+        </div>
+        <div>
+          <label for="mode">Mācību veids:</label>
+          <select id="mode" name="mode" required>
+            <option value="klatiene">Klātienē</option>
+            <option value="attalinati">Attālināti</option>
+          </select>
+        </div>
+        <div>
+          <label for="comment">Komentārs:</label>
+          <textarea id="comment" name="comment" rows="4" placeholder="Jūsu jautājums vai komentārs..."></textarea>
+        </div>
+        <div>
+          <label>
+            <input type="checkbox" name="agree" value="yes" required>
+            Piekrītu datu apstrādei
+          </label>
+        </div>
+        <button type="submit">Nosūtīt pieteikumu</button>
+      </form>
